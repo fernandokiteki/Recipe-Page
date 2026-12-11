@@ -1,4 +1,23 @@
 
 h1{
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+
+  }
+
+h3{
+  text-align: center;
 }
+
+body{
+  background-color: hsl(0, 0%, 100%)
+  font-family: 'Times New Roman', Times, serif;
+}
+
+img.small{
+  height: auto;
+  width: 800px;
+  
+}
+
+ol
