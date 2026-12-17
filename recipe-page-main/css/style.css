@@ -1,23 +1,28 @@
-
-h1{
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  text-align: center;
-
-  }
-
-h3{
-  text-align: center;
+body{
+  background-color: hsl(0, 0%, 100%);
 }
 
-body{
-  background-color: hsl(0, 0%, 100%)
-  font-family: 'Times New Roman', Times, serif;
+h1, h2, h3 {
+  font-family: "Young Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+#rose{
+color: hsl(332, 51%, 32%);
+}
+
+.para-font{
+  font-size: 16px;
 }
 
 img.small{
   height: auto;
   width: 800px;
-  
 }
 
-ol
+#box{
+  border: 1px;
+  background-color:hsl(30,54%,90%);
+  border-width: 5cm;
+}
