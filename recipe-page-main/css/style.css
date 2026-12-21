@@ -1,5 +1,13 @@
+*,
+*::before,
+*::after{
+  box-sizing: content-box;
+  
+}
+
 body{
   background-color: hsl(0, 0%, 100%);
+  font-size: 1rem;
 }
 
 h2, h3 {
@@ -19,12 +27,14 @@ color: hsl(332, 51%, 32%);
 
 img.small{
   height: auto;
-  width: 800px;
+  width: 850px;
 }
 
 #box{
-  border: 1px;
   background-color:hsl(30,54%,90%);
-  border-width: 5cm;
+  padding: 1em;
+  width: 400px;
+  margin: 50px;
+  padding: 25px;
 }
 
