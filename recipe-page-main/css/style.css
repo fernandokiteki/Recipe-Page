@@ -2,39 +2,53 @@
 *::before,
 *::after{
   box-sizing: content-box;
-  
 }
 
 body{
   background-color: hsl(0, 0%, 100%);
   font-size: 1rem;
+  margin: 12px 0px;
+  padding: 12px;
 }
 
-h2, h3 {
+img.small{
+  height: auto;
+  width: auto;
+  display: block;
+  max-width: 100%;
+  border-radius: 1em;
+}
+
+h1{
+  padding: auto;
+}
+
+h2,
+h3{
   font-family: "Young Serif", serif;
   font-weight: 400;
   font-style: normal;
   color: hsl(14, 45%, 36%);
 }
 
-#rose{
-color: hsl(332, 51%, 32%);
-}
-
 .para-font{
   font-size: 16px;
 }
 
-img.small{
-  height: auto;
-  width: 850px;
+#preparation-time{
+color: hsl(332, 51%, 32%);
 }
 
 #box{
   background-color:hsl(30,54%,90%);
-  padding: 1em;
-  width: 400px;
+  height: auto;
+  width: auto;
   margin: 50px;
-  padding: 25px;
+  padding: 10px;
+  max-width: 100%;
 }
 
+.ingredients-li{
+ color: hsl(14, 45%, 36%);
+
+}
